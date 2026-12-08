@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "oreesp",
+  "version": "${version}",
+  "name": "Ore ESP",
+  "description": "Highlights deepslate coal ore and emerald ore through walls. Toggle with R.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.oreesp.OreEspClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
